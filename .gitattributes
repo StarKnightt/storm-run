@@ -1,0 +1,3 @@
+# Preserve the exact original brief, including mixed line endings.
+/GOAL.md -text whitespace=cr-at-eol
+/PROMPT.md -text whitespace=cr-at-eol

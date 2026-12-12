@@ -1,0 +1,23 @@
+{
+  "decoded": "3900",
+  "fps": "60/1",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "bitrate": "45022605",
+  "seconds": "65.000000",
+  "audio": "aac",
+  "channels": 2,
+  "levelsMonoRmsDbFS": {
+    "crossing": -22.5,
+    "harbour": -31.7
+  },
+  "meanLuma8Bit": {
+    "first": 106.69704861111111,
+    "min": 25.88628472222222,
+    "max": 115.10633680555556
+  },
+  "longestIdenticalFramesAt64x36": 0,
+  "sha256": "82ab926b1072ea45b7601c527c61a704d4d9983dbbb930f5ab79e5a5afbd178f"
+}

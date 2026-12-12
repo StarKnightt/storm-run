@@ -1,0 +1,21 @@
+{
+  "name": "storm-run",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "round": "node tools/round.mjs",
+    "test": "node tools/test.mjs",
+    "film": "node tools/film.mjs"
+  },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "@ffprobe-installer/ffprobe": "2.1.2",
+    "playwright": "1.65.1",
+    "sharp": "^0.34.3",
+    "vite": "8.4.0",
+    "vite-plugin-singlefile": "2.3.4"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Storm Run</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body {
+        margin: 0;
+        background: #0b1728;
+        color: #f6f3df;
+        overflow: hidden;
+        font: 14px/1.5 system-ui;
+      }
+      canvas {
+        display: block;
+      }
+      aside {
+        position: absolute;
+        bottom: 4%;
+        width: 100%;
+        text-align: center;
+        pointer-events: none;
+        text-shadow:
+          0 1px 4px #000,
+          0 0 15px #000;
+        letter-spacing: 0.06em;
+        transition: opacity 0.6s;
+      }
+    </style>
+  </head>
+  <body>
+    <aside hidden></aside>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

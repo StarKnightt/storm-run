@@ -1,0 +1,37 @@
+{
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002808) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "sections": {
+    "hero": 361,
+    "deck": 296,
+    "motion": 493,
+    "beacon": 385,
+    "harbour": 170
+  },
+  "transform": {
+    "pass": true,
+    "impulseError": 0,
+    "frequencyError": 1.2543264105158158e-7
+  },
+  "glError": 0,
+  "live": {
+    "fps": 200,
+    "p50": 5,
+    "p95": 5.100000000000364,
+    "start": 6353.6,
+    "end": 7253.6
+  },
+  "controls": "pass",
+  "consoleErrors": [],
+  "physics": {
+    "maximumOffset": 0.4096869116795978,
+    "minimumOffset": -0.5253891889194726,
+    "minimumHeight": -3.4420271073136783,
+    "maximumHeight": 4.253653627043423,
+    "arrival": 52.69999999999829,
+    "dawn": 1
+  }
+}

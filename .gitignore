@@ -1,0 +1,5 @@
+﻿node_modules/
+dist/
+.world-check/
+media/*.mp4
+run-*.ps1
