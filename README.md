@@ -1,10 +1,14 @@
-![Mairi climbing a breaking swell beneath a fork of lightning](checks/round-4/hero.jpg)
+﻿![Mairi climbing a breaking swell beneath a fork of lightning](checks/round-4/hero.jpg)
 
 # Storm Run
 
 Take the wooden fishing boat *Mairi* through a night squall, pass the lighthouse on your right and steer between the red and green lights into harbour.
 
 ## Play
+
+Play it in your browser: https://starknightt.github.io/storm-run/
+
+To run it locally:
 
 Use Node 22.19 or newer with npm and a WebGL 2 browser. The game uses floating-point render targets and works best with hardware acceleration enabled.
 
@@ -17,9 +21,9 @@ Open the address Vite prints, normally [localhost on port 5173](http://localhost
 
 | Control | Action |
 | --- | --- |
-| W / ↑ | Increase throttle |
-| S / ↓ | Reduce throttle, then reverse |
-| A / ← and D / → | Turn to port and starboard |
+| W / â†‘ | Increase throttle |
+| S / â†“ | Reduce throttle, then reverse |
+| A / â† and D / â†’ | Turn to port and starboard |
 | C | Switch between the chase camera and the wheel |
 | R | Restart from open water |
 
@@ -29,11 +33,11 @@ Releasing the throttle keys holds the setting. Releasing the steering keys centr
 
 ## Watch
 
-[Storm Run, 65 seconds](media/Storm-Run.mp4) opens on the lightning strike. Each of the 3,900 frames starts at 3840 × 2160, then four samples are averaged per output pixel for 1920 × 1080 at 60 fps. The encoder targets 45 Mbps H.264 with stereo AAC. [Recording metadata](media/recording.json) gives the measured stream properties.
+[Storm Run, 65 seconds](media/Storm-Run.mp4) opens on the lightning strike. Each of the 3,900 frames starts at 3840 Ã— 2160, then four samples are averaged per output pixel for 1920 Ã— 1080 at 60 fps. The encoder targets 45 Mbps H.264 with stereo AAC. [Recording metadata](media/recording.json) gives the measured stream properties.
 
 Run `node tools/verify.mjs` to decode and check every frame and the soundtrack. [Film checks](checks/proof/film.json) include a SHA-256 checksum.
 
-The MP4 stays local under the repository’s existing ignore rule. To recreate it, keep the dev server running and use `npm run film` in another terminal with Chrome installed. On Windows the renderer checks for an existing jeep-howto FFmpeg process before capture and waits a minute between checks if busy. The film uses a fixed simulation clock and a scripted camera. Frames cross the loopback interface as high-quality JPEGs. The stereo track is generated from the same simulation at 48 kHz.
+The MP4 stays local under the repositoryâ€™s existing ignore rule. To recreate it, keep the dev server running and use `npm run film` in another terminal with Chrome installed. On Windows the renderer checks for an existing jeep-howto FFmpeg process before capture and waits a minute between checks if busy. The film uses a fixed simulation clock and a scripted camera. Frames cross the loopback interface as high-quality JPEGs. The stereo track is generated from the same simulation at 48 kHz.
 
 ## How it works
 
@@ -46,9 +50,9 @@ The MP4 stays local under the repository’s existing ignore rule. To recreate i
 
 With the server running, `npm test` exercises the keys, checks the wave transform, simulates arrival and measures live frame timing in Chrome. `node tools/framing.mjs` samples the film once per second. `npm run round -- N` records six fixed views for an unused round number from 1 to 6. Earlier rounds are protected from overwrite.
 
-[World-taste contact sheet](checks/proof/contact-sheet.png) · [Hero and reference photos](checks/proof/comparison.jpg) · [Quarter-speed motion strip](checks/proof/motion.jpg) · [Film frames](checks/proof/film.jpg)
+[World-taste contact sheet](checks/proof/contact-sheet.png) Â· [Hero and reference photos](checks/proof/comparison.jpg) Â· [Quarter-speed motion strip](checks/proof/motion.jpg) Â· [Film frames](checks/proof/film.jpg)
 
-The independent image-only critic counted **10 → 4 → 1 → 0 MAJOR issues**. The loop stopped at [round 4](checks/round-4/six.jpg). See the [round log](PROGRESS.md), [visual targets](refs/OBSERVATIONS.md) and [original brief](PROMPT.md). One foreground swell hides much of the boat in the wide still. The stern can look high in the opening shot, and the spray and waterfront architecture retain some repetition. The moving camera lifts over intervening waves.
+The independent image-only critic counted **10 â†’ 4 â†’ 1 â†’ 0 MAJOR issues**. The loop stopped at [round 4](checks/round-4/six.jpg). See the [round log](PROGRESS.md), [visual targets](refs/OBSERVATIONS.md) and [original brief](PROMPT.md). One foreground swell hides much of the boat in the wide still. The stern can look high in the opening shot, and the spray and waterfront architecture retain some repetition. The moving camera lifts over intervening waves.
 
 ## Credits
 
