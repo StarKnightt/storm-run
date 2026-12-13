@@ -1,5 +1,9 @@
 ﻿![Mairi climbing a breaking swell beneath a fork of lightning](checks/round-4/hero.jpg)
 
+<p align="center">
+  <a href="https://buymeacoffee.com/prasenx"><img src="https://raw.githubusercontent.com/StarKnightt/StarKnightt/main/assets/support/bmc-button.png" alt="Buy me a coffee" height="44"></a>&nbsp;&nbsp;<a href="https://github.com/sponsors/StarKnightt"><img src="https://raw.githubusercontent.com/StarKnightt/StarKnightt/main/assets/support/github-sponsor.svg" alt="Sponsor on GitHub" height="44"></a>
+</p>
+
 # Storm Run
 
 Take the wooden fishing boat *Mairi* through a night squall, pass the lighthouse on your right and steer between the red and green lights into harbour.
