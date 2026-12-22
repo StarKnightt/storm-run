@@ -1,3 +1,5 @@
+Before you start: install the skill this prompt uses with `npx -y skills add StarKnightt/world-taste -y`, then read its SKILL.md and follow it.
+
 ﻿# Storm Run — goal
 
 Build a photoreal, playable browser game in three.js: you steer a small wooden fishing boat through a violent night thunderstorm at sea, toward a lighthouse on a rocky headland.
